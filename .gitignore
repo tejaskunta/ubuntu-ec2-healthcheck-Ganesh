@@ -1,0 +1,11 @@
+*.pem
+*.key
+*.ppk
+*.log
+.env
+credentials
+credentials.*
+secrets
+secrets.*
+.aws/
+.ssh/
