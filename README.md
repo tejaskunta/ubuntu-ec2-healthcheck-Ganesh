@@ -1,6 +1,6 @@
 # Automated Linux Health Check Assignment
 ## Candidate Information
-- **Name**: Your Name
+- **Name**: Ganesh Tejas Kunta
 - **Assessment Objective**: Deploy an automated metrics parser script mapping system health, security contexts, and underlying cloud constraints on an AWS Ubuntu platform.
 ## Architecture Details
 - **Compute Provider**: AWS EC2 (t2.micro/t3.micro Instance)
